@@ -34,3 +34,5 @@ m.std(d)
 m.median(d)
 m.var(d)
 ```
+
+There you go! Just sequentially put this instruction in a single file and run it. You can also get the file in `examples/tests/distribution_measures.py`. Stay focus and you should be ready for everything.
