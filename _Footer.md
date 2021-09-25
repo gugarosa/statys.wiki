@@ -1,1 +1,1 @@
-[`statys`](https://github.com/gugarosa/statys)© Copyright 2021 – Licensed by [GPL-3.0](https://github.com/gugarosa/statys/blob/master/LICENSE)
+[`statys`](https://github.com/gugarosa/statys)© Copyright 2021 – Licensed by [Apache 2.0](https://github.com/gugarosa/statys/blob/master/LICENSE)
